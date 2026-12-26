@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T02:41:34.607Z",
+ "updatedAt": "2026-12-26T02:29:23.726Z",
  "sources": [
   "CVM dados abertos (DFP/ITR/FCA)",
   "Yahoo Finance",
@@ -17367,9 +17367,9 @@
    "Lucro Líquido": 346171000,
    "Preço Teto Bazin": 3.91,
    "Desconto Bazin": 38.62,
-   "MA5": 2.66,
-   "MA10": 2.65,
-   "MA20": 2.72,
+   "MA5": 2.63,
+   "MA10": 2.64,
+   "MA20": 2.71,
    "MMA50": 3.08,
    "MA100": 3.38,
    "MA200": 4.06
